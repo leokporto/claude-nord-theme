@@ -1,0 +1,5 @@
+{
+  "name": "claude-nord-theme",
+  "owner": { "name": "leokporto" },
+  "plugins": [{ "name": "nord-theme", "source": "./" }]
+}
