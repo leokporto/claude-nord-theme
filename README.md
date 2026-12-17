@@ -1,40 +1,42 @@
+[Leia em português](README.pt-BR.md)
+
 # nord-theme
 
-Tema de cores para o Claude Desktop baseado na paleta [Nord](https://www.nordtheme.com). Muda só as cores: layout, fontes e espaçamento continuam os do app. Tem variante dark (padrão) e light.
+A color theme for Claude Desktop based on the [Nord](https://www.nordtheme.com) palette. It only changes colors: the layout, fonts and spacing stay the app's own. It comes in dark (default) and light variants.
 
-## Instalar
+## Install
 
-No Claude Desktop: clique em **+** ao lado da caixa de mensagem, abra **Plugins**, escolha **Add marketplace**, informe `leokporto/claude-nord-theme` e clique em **Add plugin**.
+In Claude Desktop: click **+** next to the message box, open **Plugins**, choose **Add marketplace**, enter `leokporto/claude-nord-theme` and click **Add plugin**.
 
-No prompt de uma sessão do Claude Code no terminal:
+At the prompt of a Claude Code session in the terminal:
 
 ```
 /plugin install nord-theme --marketplace leokporto/claude-nord-theme
 ```
 
-Ou direto no shell:
+Or straight from your shell:
 
 ```
 claude plugin install nord-theme --marketplace leokporto/claude-nord-theme
 ```
 
-O terminal e os editores não desenham temas: as cores aparecem no app.
+The terminal and editors don't draw themes: the colors show up in the app.
 
-## Usar
+## Use
 
-| Comando | O que faz |
+| Command | What it does |
 |---|---|
-| `/nord dark` | Nord escuro (padrão) |
-| `/nord light` | Nord claro |
-| `/nord auto` | Segue o modo do app |
-| `/nord off` | Desliga o tema |
+| `/nord dark` | Dark Nord (default) |
+| `/nord light` | Light Nord |
+| `/nord auto` | Follows the app's mode |
+| `/nord off` | Turns the theme off |
 
-A escolha fica salva em cada máquina.
+Your choice is saved on each machine.
 
-## Contraste
+## Contrast
 
-As cores de texto foram clareadas (dark) ou escurecidas (light) para buscar 4,5:1. Alguns casos no dark ficam abaixo disso: etiquetas coloridas fixas do app, texto marcado, selos dentro de menus e o destaque de código, que usa o tema `nord` do próprio app.
+Text colors were lightened (dark) or darkened (light) to aim for 4.5:1. Some cases in dark stay below that: the app's fixed colored labels, highlighted text, badges inside menus, and code highlighting, which uses the app's own `nord` theme.
 
-## Créditos
+## Credits
 
-A paleta é do projeto Nord. Este é um tema não oficial, sem vínculo com o Nord nem com a Anthropic.
+The palette comes from the Nord project. This is an unofficial theme, not affiliated with Nord or Anthropic.
