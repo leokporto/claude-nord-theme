@@ -76,7 +76,9 @@ const { theme: made } = makeColors({
         'text-muted': ON_DARK.muted,
       },
       // O botão primário é pintado com gray-0 e o hover dele com gray-100.
-      stops: { 0: NORD.nord8, 100: NORD.nord9 },
+      // O Desktop recusa o tema inteiro se gray-0 e gray-550 ficarem abaixo de
+      // 1.8:1, e makeColors não avisa. Por isso o 550 (nord3 clareado) é fixo.
+      stops: { 0: NORD.nord8, 100: NORD.nord9, 550: '#74809a' },
     },
     roles: {
       accent: { seed: NORD.nord8, stops: { 300: ON_DARK.accent, 450: NORD.nord8, 500: NORD.nord9, 600: NORD.nord10 } },
