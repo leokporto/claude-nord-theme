@@ -64,7 +64,7 @@ test('liga em dark, troca de modo e desliga', async ($, on) => {
   expect(sets).toEqual(['dark', 'light', undefined])
 
   const off = await $.command.run({ command: 'nord', args: 'off', ...FROM })
-  expect(off.text).toMatch(/desligado/)
+  expect(off.text).toMatch(/is off/)
   expect(cleared).toBe(1)
 
   // Desligado continua desligado na próxima sessão.

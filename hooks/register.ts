@@ -14,7 +14,7 @@ export const register: Register = on => {
   on('session.start', async ($, e, next) => {
     await $.command.register({
       name: 'nord',
-      description: 'Tema Nord: dark, light, auto (segue o app) ou off',
+      description: 'Nord theme: dark, light, auto (follows the app) or off',
       argumentHint: 'dark | light | auto | off',
     })
 
@@ -36,17 +36,17 @@ export const register: Register = on => {
     const asked = e.args.trim().toLowerCase() || 'dark'
 
     if (!isMode(asked)) {
-      return { text: 'Use /nord dark, /nord light, /nord auto ou /nord off.' }
+      return { text: 'Use /nord dark, /nord light, /nord auto or /nord off.' }
     }
     await $.store.set('mode', asked)
 
     if (asked === 'off') {
       await $.theme.clear()
 
-      return { text: 'Tema Nord desligado. Para voltar: /nord dark.' }
+      return { text: 'Nord theme is off. To turn it back on: /nord dark.' }
     }
     const set = await paint($, asked)
 
-    return { text: set.isDrawn ? `Tema Nord ligado (${asked}).` : `Nord não aparece aqui: ${set.reason}` }
+    return { text: set.isDrawn ? `Nord theme is on (${asked}).` : `Nord can't be drawn here: ${set.reason}` }
   })
 }

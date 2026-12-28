@@ -1,5 +1,5 @@
 {
   "name": "nord-theme",
-  "version": "0.1.1",
-  "description": "Tema de cores Nord (dark e light) para o Claude, com texto em contraste AA"
+  "version": "0.1.2",
+  "description": "Nord color theme (dark and light) for Claude Desktop"
 }
