@@ -4,6 +4,8 @@
 
 A color theme for Claude Desktop based on the [Nord](https://www.nordtheme.com) palette. It only changes colors: the layout, fonts and spacing stay the app's own. It comes in dark (default) and light variants.
 
+![Claude Desktop with the dark Nord theme](docs/nord-dark.png)
+
 ## Install
 
 In Claude Desktop: click **+** next to the message box, open **Plugins**, choose **Add marketplace**, enter `leokporto/claude-nord-theme` and click **Add plugin**.
